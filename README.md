@@ -2,7 +2,7 @@
 
 A collection of small Java programs for practicing language fundamentals and object-oriented programming. Each topic is organized in its own directory; this repository is a learning collection rather than one application.
 
-## Topics covered
+## Topics Covered
 
 - Java fundamentals, variables, operators, and control flow
 - Arrays, strings, and methods
@@ -11,7 +11,7 @@ A collection of small Java programs for practicing language fundamentals and obj
 - Java 8 concepts, including lambdas, functional interfaces, and streams
 - File handling
 
-## Run an example
+## Run an Example
 
 You need a JDK. Clone the repository, open a topic directory in an IDE such as Eclipse, and run an individual class. For a standalone class with no package declaration, you can also compile and run it from its directory:
 
